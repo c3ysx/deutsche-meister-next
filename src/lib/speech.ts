@@ -59,7 +59,7 @@ export function stopSpeaking(): void {
 }
 
 export function isSpeaking(): boolean {
-  return typeof window !== 'undefined' && window.speechSynthesis?.speaking ?? false;
+  return typeof window !== 'undefined' && (window.speechSynthesis?.speaking ?? false);
 }
 
 export function getAvailableGermanVoices(): SpeechSynthesisVoice[] {

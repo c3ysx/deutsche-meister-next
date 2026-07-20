@@ -2,20 +2,8 @@
    DEUTSCHE MEISTER - Utility Functions
    ============================================= */
 
-import { Level, LevelInfo } from './types';
-
-export const LEVEL_SYSTEM: LevelInfo[] = [
-  { name: 'Neuling (Acemi)', xp: 0 },
-  { name: 'Anfänger (Başlangıç)', xp: 100 },
-  { name: 'Schüler (Öğrenci)', xp: 250 },
-  { name: 'Sprachliebhaber (Dilsever)', xp: 500 },
-  { name: 'Fortgeschritten (Gelişmiş)', xp: 1000 },
-  { name: 'Profi (Profesyonel)', xp: 2000 },
-  { name: 'Experte (Uzman)', xp: 3500 },
-  { name: 'Meister (Usta)', xp: 5000 },
-  { name: 'Sprachgenie (Dil Dahisi)', xp: 7500 },
-  { name: 'Deutscher Meister (Almanya Şampiyonu)', xp: 10000 },
-];
+import { LevelInfo } from './types';
+import { LEVEL_SYSTEM } from './constants';
 
 export function getLevelInfo(xp: number): { current: LevelInfo; next: LevelInfo; progress: number } {
   let current = LEVEL_SYSTEM[0];
